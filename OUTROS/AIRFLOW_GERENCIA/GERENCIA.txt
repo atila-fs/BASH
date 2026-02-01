@@ -1,0 +1,16 @@
+# Iniciar Uvicorn Database #
+./db-init.sh
+
+# OBS: Se o WS acabar sendo iniciado antes da DATABASE quando o login for realizado vai ocorrer o erro #
+# (BAD REQUEST - The referrer does not match the host.) #
+
+# Iniciar serviço Uvicorn Webserver #
+./ws-init.sh
+
+# Iniciar serviço Uvicorn Scheduler #
+./sch-init.sh
+
+# Encerrar um serviço #
+./kill.sh
+
+# OBS > Informar o nome do serviço sendo as opções validar (webserver) e (scheduler) #
